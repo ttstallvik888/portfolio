@@ -1,0 +1,82 @@
+h1 {
+    color: rgb(84, 40, 84);
+}
+
+.navbar {
+    color: rgb(84, 40, 84);
+}
+
+body {
+    background-color: antiquewhite;
+} 
+
+p {
+    font-family: 'Times New Roman', Times, serif
+}
+
+img {
+    float: right;
+    margin-right: 100px;
+}
+
+h1 {
+    font-family: 'Astloch'; 
+}
+
+p {
+    font-family: serif;
+    font-style: normal;
+    color: rgb(84, 40, 84);
+}
+
+/*margins for indenting poetry lines differently*/ 
+
+p {
+  margin-left: 80px;
+  margin-top: 50px;
+}
+
+.line2 {
+    margin-left: 130px;
+    margin-top: 50px;
+}
+
+.line3 {
+    margin-left: 200px;
+    margin-top: 70px;
+}
+
+.intro {
+    font-family: arial;
+    background-color: grey;
+    color: dark-grey;
+}
+
+
+ul { 
+    float: top;
+  list-style-type: none;
+  margin: 0;
+  padding: 0; 
+}
+
+ul li { /*to make the list items in the nav bar one after another*/
+    font-family: 'Astloch';
+  float: left;
+  margin-left: 70px;
+  margin-right: 70px;
+  text-decoration: none; 
+}
+
+.top-of-page { /*aligns the navbar to the header, but the function here is referring
+    to the two of them as a group*/
+    display: flex;
+    justify-content: space-between;
+}
+
+.about-bio {
+    text-align: center;
+    margin-left: 15%;
+    margin-right: 15%;
+    margin-top: 15%;
+}
