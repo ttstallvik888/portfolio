@@ -1,17 +1,20 @@
-h1 {
-    color: rgb(84, 40, 84);
-}
-
-.navbar {
-    color: rgb(84, 40, 84);
-}
-
 body {
     background-color: antiquewhite;
+    color: rgb(84, 40, 84);
 } 
 
 p {
-    font-family: 'Times New Roman', Times, serif
+    font-family: 'Times New Roman', Times, serif;
+    font-style: normal; 
+    color: rgb(84, 40, 84);
+}
+
+h1 {
+    color: rgb(84, 40, 84);
+    font-family: 'Astloch';
+    margin-left:5%;
+    margin-top: 5%;
+    padding: 0px;
 }
 
 img {
@@ -19,19 +22,36 @@ img {
     margin-right: 100px;
 }
 
-h1 {
-    font-family: 'Astloch'; 
+/*navigation bar + header alignment/ formatting */
+
+.navbar {
+    color: rgb(84, 40, 84);
+    float: top;
+  list-style-type: none;
 }
 
-p {
-    font-family: serif;
-    font-style: normal;
-    color: rgb(84, 40, 84);
+.navopt { 
+    font-family: 'Astloch';
+  float: left; /*to make the list items in the nav bar one after another*/
+  margin-left: 70px;
+  margin-right: 70px;
+  margin-top: 5%;
+  text-decoration: none; 
 }
+
+.top-of-page { /*aligns the navbar to the header, but the function here is referring
+    to the two of them as a group*/
+    display: flex;
+    justify-content: space-between;
+    padding: 0px;
+}
+
+/*end of navigation bar + header alignment/ formatting */
+
 
 /*margins for indenting poetry lines differently*/ 
 
-p {
+.line1 {
   margin-left: 80px;
   margin-top: 50px;
 }
@@ -46,33 +66,9 @@ p {
     margin-top: 70px;
 }
 
-.intro {
-    font-family: arial;
-    background-color: grey;
-    color: dark-grey;
-}
+/*end of line indenting styling*/
 
-
-ul { 
-    float: top;
-  list-style-type: none;
-  margin: 0;
-  padding: 0; 
-}
-
-ul li { /*to make the list items in the nav bar one after another*/
-    font-family: 'Astloch';
-  float: left;
-  margin-left: 70px;
-  margin-right: 70px;
-  text-decoration: none; 
-}
-
-.top-of-page { /*aligns the navbar to the header, but the function here is referring
-    to the two of them as a group*/
-    display: flex;
-    justify-content: space-between;
-}
+/* about page specific*/
 
 .about-bio {
     text-align: center;
@@ -80,3 +76,43 @@ ul li { /*to make the list items in the nav bar one after another*/
     margin-right: 15%;
     margin-top: 15%;
 }
+
+/*poetry and prose pages specific*/
+
+.poems {
+    margin-left: 5%;
+}
+
+.prose-pieces {
+    margin-left: 5%;
+}
+
+/* working out the poetry page, how to make the poems appear*/
+
+/*dunno what is going on down there but its woring ...*/
+
+/*for passport entry*/
+
+#cont {
+    display: none;
+}
+#show:target #cont {
+    display: inline-block;
+    margin-left: 200px;
+}
+
+{#show:target #show
+    display: none;
+}
+
+
+/*for passport entry*/
+
+
+
+/* end of working out the poetry page, how to make the poems appear*/
+
+
+
+
+
