@@ -25,38 +25,59 @@
             <p class="hs-poems">High School</p>
                 <ul class="hs-poems-list">
                     <li class="work">
-                        <div id="show">
-                            <a href="#show" id="show">"Passport Entry to the Dining Table"</a>
-                            <div id="cont" class="passport"> "When I say citizenship..."
-                            <a href="#hide" id="hide" >Close</a>
-                            </div>
+                        <p><span class="toggle-trigger" onclick="toggle('content1')">"Passport Entry to the Dining Table"</span></p>
+                        <div id="content1" class="toggle-text">
+                            <p>When I say citizenship ...</p>
                         </div>
                     </li>
                     <li class="work">
-                        <div id="show">
-                            <a href="#show" id="show">"Atlantic Ocean Road"</a>
-                            <div id="cont">
-                            <a href="#hide" id="hide" >Close</a>
-                            </div>
-                        </div>
-                    </li>
-                    <li class="work">
-                        <div id="show">
-                            <a href="#show" id="show">"Eurydice"</a>
-                            <div id="cont"> "love, like a poplar tree ..." 
-                            <a href="#hide" id="hide" >Close</a>
-                            </div>
+                        <p><span class="toggle-trigger" onclick="toggle('content2')">"Atlantic Ocean Road"</span></p>
+                        <div id="content2" class="toggle-text">
+                            <p>I lost self on the speedway ...</p>
                         </div>
                     </li>
                 </ul>
             <p class="col-poems">College</p>
                 <ul class="col-poems-list">
-                    <li class="work">"When a Child in the Village Dies"</li>
-                    <li class="work">"Blues Toes in the Softening Light"</li>
-                    <li class="work">"If I Can't Make Music"</li>
-                    <li class="work">"Bones of Bird House"</li>
-                    <li class="work">"Blue Fjord View Off the Bird House Deck"</li>
+                    <li class="work">
+                        <p><span class="toggle-trigger" onclick="toggle('content3')">"When a Child in the Village Dies"</span></p>
+                        <div id="content3" class="toggle-text">
+                            <p>I was told a story ...</p>
+                        </div>
+                    </li>
+                    <li class="work">
+                        <p><span class="toggle-trigger" onclick="toggle('content4')">"Blue Toes in the Softening Light"</span></p>
+                        <div id="content4" class="toggle-text">
+                            <p>I can’t hear the sound of any rain falling ...</p>
+                        </div>
+                    </li>
+                    <li class="work">
+                        <p><span class="toggle-trigger" onclick="toggle('content5')">"If I Can't Make Music"</span></p>
+                        <div id="content5" class="toggle-text">
+                            <p>I can’t hear the sound of any rain falling ...</p>
+                        </div>
+                    </li>
+                    <li class="work">
+                        <p><span class="toggle-trigger" onclick="toggle('content6')">"Bones of Bird House"</span></p>
+                        <div id="content6" class="toggle-text">
+                            <p>aren't bloody, I mean bones of ...</p>
+                        </div>
+                    </li>
+                    <li class="work">
+                        <p><span class="toggle-trigger" onclick="toggle('content7')">"Blue Fjord View Off the Bird House Deck"</span></p>
+                        <div id="content7" class="toggle-text">
+                            <p>the nature of loneliness</p>
+                        </div>
+                    </li>
                 </ul>
         </ul>
+
+    <script>
+        function toggle(id) {
+            const element = document.getElementById(id);
+            element.classList.toggle('show');
+        }
+    </script>
+
     </body>
 

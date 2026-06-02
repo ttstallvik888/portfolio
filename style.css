@@ -44,7 +44,9 @@ img {
     display: flex;
     justify-content: space-between;
     padding: 0px;
+    
 }
+
 
 /*end of navigation bar + header alignment/ formatting */
 
@@ -91,22 +93,26 @@ img {
 
 /*dunno what is going on down there but its woring ...*/
 
-/*for passport entry*/
+/* for poetry list*/
 
-#cont {
-    display: none;
-}
-#show:target #cont {
-    display: inline-block;
-    margin-left: 200px;
-}
+.toggle-trigger {
+            cursor: pointer;
+            color: rgb(84, 40, 84);
+        }
 
-{#show:target #show
-    display: none;
-}
+        .toggle-trigger:hover {
+            color: #2c445d;
+        }
 
+        .toggle-text { /*this is where i need to mess around with format*/
+            display: none;
+            margin-top: 10px;
+            padding: 15px;
+        }
 
-/*for passport entry*/
+        .toggle-text.show {
+            display: block;
+        }
 
 
 
